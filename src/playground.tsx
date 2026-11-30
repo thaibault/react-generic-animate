@@ -23,6 +23,10 @@ import {createRoot} from 'react-dom/client'
 
 import {GenericAnimate} from '.'
 // endregion
+/**
+ * Playground application toggling two animated texts every two seconds.
+ * @returns React element.
+ */
 const Application = () => {
     const [fadeState, setFadeState] = useState(false)
 
